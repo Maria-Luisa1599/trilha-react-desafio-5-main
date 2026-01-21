@@ -1,0 +1,18 @@
+
+.Addbutton{
+    display:flex;
+    align-items:center;
+    justify-content: center;
+
+    gap: 8px;
+    margin-top: 15px;
+
+    width: 120px;
+    height: 50%;
+    
+    background: #23b895;
+    background: linear-gradient(90deg,rgba(42, 123, 155, 1) 0%, rgb(64, 132, 138) 50%, rgba(42, 123, 155, 1)100%);
+    
+    border: 1px solid #242424;
+    border-radius: 4px;
+}
